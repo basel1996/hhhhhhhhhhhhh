@@ -1,0 +1,6 @@
+# Build artifacts
+deploy.zip
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
